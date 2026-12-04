@@ -588,7 +588,7 @@ requires-dist = [
     { name = "resend", specifier = ">=2.0.0" },
     { name = "segno", specifier = ">=1.6.0" },
     { name = "sqlalchemy", specifier = ">=2.0.44" },
-    { name = "tenuo", specifier = ">=0.3.9,<0.4" },
+    { name = "tenuo", specifier = ">=0.3.10,<0.4" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.37.0" },
 ]
 
@@ -2069,19 +2069,19 @@ wheels = [
 
 [[package]]
 name = "tenuo"
-version = "0.3.9"
+version = "0.3.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jsonschema", extra = ["format"] },
     { name = "pydantic" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/51/21/24d938878e1ff62cbc391974dd998bd881618e63fbc4fe2399a5db785d0c/tenuo-0.3.9.tar.gz", hash = "sha256:d2305d7b8df7a31d6208d82a7ed4289904dc8c974d84d778eb5401ec72c835cd", size = 3128481, upload-time = "2026-11-28T07:58:44.669Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/65/d7/5a90fba2d766ddab13326787ebbd8adb2e1fc3855591fe137ea37876ba5c/tenuo-0.3.10.tar.gz", hash = "sha256:2a8f44ae3ab4aef5507de87467332465ee04ff684a5bcec19102ef09e2303bac", size = 3238054, upload-time = "2026-12-04T20:07:07.94Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5b/7a/fe6ce450406181faef6575fe4ff113b9516ad990fea58ae9bafb2e101fa6/tenuo-0.3.9-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:91fdf722622bae99a6f6484d3201b6d4d06379cd0f4548bee4f5d3bfb2726e56", size = 5943649, upload-time = "2026-11-28T07:58:38.055Z" },
-    { url = "https://files.pythonhosted.org/packages/ec/2f/a32df3b1ca8852ce86f2985e6cf6f8c4a634f4263dc88a0024d490515add/tenuo-0.3.9-cp39-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:0256ce0f519c0492184fea4380a97d14eaf0769b02e2da388e0840c9adf548b4", size = 6169929, upload-time = "2026-11-28T07:58:39.813Z" },
-    { url = "https://files.pythonhosted.org/packages/51/09/495caaa0e14095e856f1aff2f51c9820bf2cf89bc321b3ac211cabe3b074/tenuo-0.3.9-cp39-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:55d526e9b0f228060f91bf71ca4332e60807d391cd77b06654757a9b60b30c6b", size = 6528007, upload-time = "2026-11-28T07:58:41.596Z" },
-    { url = "https://files.pythonhosted.org/packages/4c/90/cd7a7ae5b6f905056865ac2a6be28ce60bd4aecaea22ecbf42d16c417bdb/tenuo-0.3.9-cp39-abi3-win_amd64.whl", hash = "sha256:c0667ab61998763020360c53822be54fae8004bcce1330804d2ee058e4893eff", size = 6243208, upload-time = "2026-11-28T07:58:43.148Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/62/049fb59f1a8340aea0cf1f7d8b9bff0805469b297226728fc86c29e9a1a4/tenuo-0.3.10-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:cd19f23cd4b01bdd0393b90647decfbe8964c010ddffe5af5071faa27fff98e9", size = 5997238, upload-time = "2026-12-04T20:07:00.876Z" },
+    { url = "https://files.pythonhosted.org/packages/e1/00/c7eb8b1c2dad8bffcf11072f06b07cc2eabb5e83678fb1568ae9e97a7dad/tenuo-0.3.10-cp39-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:fae9e86f62e581539b2ff86637317d61fe05c2dc6e3df64bfb75ad53524fa72d", size = 6229701, upload-time = "2026-12-04T20:07:03.464Z" },
+    { url = "https://files.pythonhosted.org/packages/76/b6/94b947c55a3fe6059a06afa0c37c36892c03ee79dedde69b37b897994571/tenuo-0.3.10-cp39-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:8be07bd97d77a2ec57833dac3a44b9b17ce94b2e0e8e201c9d6f9ca611ef4dc2", size = 6586773, upload-time = "2026-12-04T20:07:05.005Z" },
+    { url = "https://files.pythonhosted.org/packages/29/d5/d3d75467fcb2fc22981cdbf029494e820ac1755d56238e8a6d331b873115/tenuo-0.3.10-cp39-abi3-win_amd64.whl", hash = "sha256:459fb21d099d341a6b4b8332a13ebfb2b3ae5e8493592382ea247888a1132cc6", size = 6287506, upload-time = "2026-12-04T20:07:06.505Z" },
 ]
 
 [[package]]
